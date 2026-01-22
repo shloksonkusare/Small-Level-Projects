@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>🍅 Pomodoro Timer</h1>
+
+    <div class="timer" id="timer">00:25:00</div>
+    <div class="mode" id="mode">Focus</div>
+
+    <div class="sliders">
+        <div class="slider-group">
+            <label>Hours</label>
+            <input type="range" min="0" max="5" value="0" id="hours">
+            <span id="hoursValue">0</span>
+        </div>
+
+        <div class="slider-group">
+            <label>Minutes</label>
+            <input type="range" min="1" max="59" value="25" id="minutes">
+            <span id="minutesValue">25</span>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+    </div>
+
+    <div class="sessions">
+        Sessions Completed: <span id="sessions">0</span>
+    </div>
+</div>
+
+<audio id="alarm" src="Pomodoro-Timer\alarm.wav"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
